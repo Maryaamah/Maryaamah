@@ -36,19 +36,19 @@ I'm still learning, experimenting and finding my path, one project at a time.
 
 ###  Featured Projects
 
-**1. Discover Her **
+1. Discover Her 
 
 A project focused on supporting women's growth and participation in technology through learning roadmaps, mentorship and practical opportunities.
 
 [Explore Repository](https://github.com/Maryaamah/Discover-Her) | [Live Demo](https://discover-her.ai.studio/)
 
-**2. Offline Sales & Inventory Management System**
+2. Offline Sales & Inventory Management System
 
 An offline desktop software project developed to support business sales and inventory operations. The public repository contains an anonymised case study.
 
 [Explore Case Study](https://github.com/Maryaamah/offline-sales-inventory-management-system)
 
-**3. Geek Bank **
+3. Geek Bank 
 
 A Python-based bank account management project built as part of my programming practice.
 
