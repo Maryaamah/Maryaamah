@@ -67,4 +67,4 @@ I'm open to meaningful collaborations, learning opportunities, connecting with d
 
 ---
 
-**Curious mind. Continuous learner. Future AI Engineer, In Shaa Allah.** 🚀🦋
+**Curious mind. Continuous learner. Future AI Engineer, In Shaa Allah...** 
