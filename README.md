@@ -1,4 +1,4 @@
-# Heyyy, I'm Maryaamah Ibrahim Koli 🦋
+# Heyyy, I'm Maryaamah Ibrahim Koli 
 
 ### Computer Science Student | Aspiring AI Engineer | Technology & Innovation Enthusiast
 
@@ -34,9 +34,9 @@ I'm still learning, experimenting and finding my path, one project at a time.
 - Machine Learning
 - Software Development
 
-### 💻 Featured Projects
+###  Featured Projects
 
-**1. Discover Her 🦋**
+**1. Discover Her **
 
 A project focused on supporting women's growth and participation in technology through learning roadmaps, mentorship and practical opportunities.
 
